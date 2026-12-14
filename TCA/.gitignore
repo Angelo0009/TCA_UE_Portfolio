@@ -1,0 +1,9 @@
+# Unreal Engine generated folders
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio files
+*.sln
+*.vsidx
+.vsconfig
